@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="108" height="108" rx="22" ry="22" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="108" height="108" fill="#0F4C81" />
+    <path d="M0,62 C28,50 64,84 108,58 L108,108 L0,108 Z" fill="#16609E" />
+    <!-- Shield outline -->
+    <path d="M54,22 L78,31 L78,52 C78,68 67.5,80.5 54,86 C40.5,80.5 30,68 30,52 L30,31 Z" fill="#FFFFFF" />
+    <!-- Inner teal shield -->
+    <path d="M54,27 L73,34.2 L73,51.8 C73,64.8 64.5,75.2 54,80.1 C43.5,75.2 35,64.8 35,51.8 L35,34.2 Z" fill="#0D9488" />
+    <!-- Medical cross -->
+    <path d="M50,41 L58,41 L58,49 L66,49 L66,57 L58,57 L58,65 L50,65 L50,57 L42,57 L42,49 L50,49 Z" fill="#FFFFFF" />
+    <!-- Scan corner brackets -->
+    <path d="M24,36 L24,25 L35,25" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M84,36 L84,25 L73,25" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M24,72 L24,83 L35,83" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M84,72 L84,83 L73,83" fill="none" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

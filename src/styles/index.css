@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/700.css";
+@import "@fontsource/noto-sans-devanagari/400.css";
+@import "@fontsource/noto-sans-devanagari/600.css";
+@import "@fontsource/noto-sans-devanagari/700.css";
+
+@theme {
+  --color-medical-blue: #0F4C81;
+  --color-medical-blue-dark: #0A3358;
+  --color-medical-blue-light: #1D6FA5;
+  --color-medical-blue-container: #E3EFFB;
+
+  --color-teal-accent: #0D9488;
+  --color-teal-dark: #0F766E;
+  --color-teal-container: #CCFBF1;
+
+  --color-bg-app: #F4F7FB;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #EEF3F8;
+  --color-border-subtle: #D8E1EC;
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+
+  --color-match-red: #B91C1C;
+  --color-match-red-bright: #DC2626;
+  --color-match-red-container: #FEF2F2;
+  --color-match-red-border: #FCA5A5;
+
+  --color-near-amber: #B45309;
+  --color-near-amber-bright: #D97706;
+  --color-near-amber-container: #FFFBEB;
+  --color-near-amber-border: #FCD34D;
+
+  --color-not-listed-slate: #334155;
+  --color-not-listed-soft: #475569;
+  --color-not-listed-container: #F1F5F9;
+  --color-not-listed-border: #CBD5E1;
+
+  --color-demo-indigo: #3730A3;
+  --color-demo-container: #EEF2FF;
+  --color-demo-border: #C7D2FE;
+
+  --font-sans: "Inter", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #F4F7FB;
+  color: #0F172A;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@keyframes scanSweep {
+  0% {
+    top: 8%;
+  }
+  50% {
+    top: 88%;
+  }
+  100% {
+    top: 8%;
+  }
+}
+
+.animate-scan-sweep {
+  animation: scanSweep 2.4s ease-in-out infinite;
+}
+
+@keyframes flowPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateX(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(4px);
+  }
+}
+
+.animate-flow-pulse {
+  animation: flowPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: softFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-enter {
+  animation: cardEnter 0.28s ease-out both;
+}
+
+/* Custom crisp scrollbars for desktop panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Focus accessibility */
+:focus-visible {
+  outline: 2px solid #0D9488;
+  outline-offset: 2px;
+}
+
+/* Print / high-contrast friendliness */
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan-sweep,
+  .animate-flow-pulse,
+  .animate-fade-up,
+  .animate-card-enter {
+    animation: none;
+  }
+}
